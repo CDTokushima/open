@@ -2,6 +2,7 @@
 
 | イベント名称 | 申込時期 | 対象者 | 概要 |
 |---|---|---|---|
+| JAPAN AI CUP | 1月 | 誰でも | [Webサイト](https://kikaku.ai-gakkai.or.jp/article/about_japanaicup) |
 | JAPAN AI CUP 2026 中高生AI・DS探究部門 | 1月 | 中学生・高校生 | [Webサイト](https://kikaku.ai-gakkai.or.jp/article/8vFfgLvK) |
 | 中高生探究コンテスト2027 | 1月 | 中学生・高校生 | [Webサイト](https://tankyucontest.jp/) |
 | Coolest Projects Japan | 1月 | 18歳以下 | [Webサイト](https://coolestprojects2026.coderdojo.jp/) |
@@ -34,7 +35,6 @@
 | 全国情報教育コンテスト（全情コン） | 11月 | 中学生〜高校生 | [Webサイト](https://zenjyocon.jp/) |
 | 科学の甲子園	| 11月 | 高校生 |	[Webサイト](https://koushien.jst.go.jp/koushien/) |
 | 全国高校生マイプロジェクトアワード | 12月 | 高校生 | [Webサイト](https://myprojects.jp/) |
-| JAPAN AI CUP | 12月 | 誰でも | [Webサイト](https://www.ai-gakkai.or.jp/aicup/) |
 | IPA セキュリティ・キャンプミニ | - | 大学院生以下 | [Webサイト](https://www.security-camp.or.jp/minicamp/index.html) |
 | Why!?プログラミングフェス | - | 小学生 | [Webサイト](https://edu.web.nhk/school/sougou/programming/) |
 | Kaggle | - | 誰でも | [Webサイト](https://www.kaggle.com/) |
